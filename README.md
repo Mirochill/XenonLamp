@@ -12,6 +12,10 @@ Requirements
 
 [py-cord >=2.0.0-rc.1](https://docs.pycord.dev/en/master/installing.html#installing)`pip3 install -U py-cord --pre`
 
+For Python 3.13 or newer, also install [audioop-lts](https://pypi.org/project/audioop-lts/) because `audioop` was removed from the standard library:
+
+`pip3 install audioop-lts`
+
 Usage
 ------
 inside of the main.py file you'll find `bot.run()` and `direction = ("X.X.X.X", 27015)`, in the first one you put your discord bot token and in the second you put your IP + Port. Pretty self-explanitory.
